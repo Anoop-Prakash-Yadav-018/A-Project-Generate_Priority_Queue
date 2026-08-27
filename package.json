@@ -1,0 +1,17 @@
+{
+  "name": "persistent-priority-queue",
+  "version": "1.0.0",
+  "description": "Dependency-free persistent double-ended priority queue for Node.js.",
+  "main": "module.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "priority-queue",
+    "binary-heap",
+    "nodejs",
+    "persistence"
+  ],
+  "author": "Anoop Prakash Yadav",
+  "license": "MIT"
+}
